@@ -1,0 +1,27 @@
+body{
+background: radial-gradient(circle at top, #0f0020, #000000);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+font-family: "Orbitron", sans-serif;
+}
+
+#juego{
+
+border: 3px solid #00ffff;
+
+box-shadow: 
+0 0 10px #00ffff,
+0 0 20px #ff00ff,
+0 0 40px #00ffff;
+
+border-radius: 10px;
+
+}
+
+canvas {
+display: block;
+margin: auto;
+}
